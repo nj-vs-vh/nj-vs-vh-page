@@ -43,3 +43,8 @@ one more year of python, this time focusing on "sustainabilty", i.e. solving the
 abandoning my personal and work commitments. most days solved in ~1 hr time, which is a bit
 improvement with respect to the previous years. performance and code clarity are consequently lower,
 but overall i'm very satisfied with myself this year.
+
+## 2025
+
+unfinished rust solutions... to be completed?
+
