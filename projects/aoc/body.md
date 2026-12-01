@@ -48,3 +48,7 @@ but overall i'm very satisfied with myself this year.
 
 unfinished rust solutions... to be completed?
 
+## 2026
+
+wip...
+
